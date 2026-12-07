@@ -2,8 +2,7 @@ class Solution {
 public:
     int search(vector<int>& nums, int target) {
         int l=0,h=nums.size()-1,m,pivot;
-        while(l<=h){
-            if(l==h)break;
+        while(l<h){
             m=l+(h-l)/2;
             if(nums[h]<nums[m])l=m+1;
             else h=m;
