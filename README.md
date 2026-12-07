@@ -73,6 +73,7 @@
 | [0503-next-greater-element-ii](https://github.com/avinashtorm/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/avinashtorm/leetcode/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/avinashtorm/leetcode/tree/master/0542-01-matrix) |
+| [0704-binary-search](https://github.com/avinashtorm/leetcode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/avinashtorm/leetcode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/avinashtorm/leetcode/tree/master/0735-asteroid-collision) |
 | [0907-sum-of-subarray-minimums](https://github.com/avinashtorm/leetcode/tree/master/0907-sum-of-subarray-minimums) |
@@ -224,6 +225,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/avinashtorm/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0704-binary-search](https://github.com/avinashtorm/leetcode/tree/master/0704-binary-search) |
 | [1631-path-with-minimum-effort](https://github.com/avinashtorm/leetcode/tree/master/1631-path-with-minimum-effort) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/avinashtorm/leetcode/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Ordered Set
