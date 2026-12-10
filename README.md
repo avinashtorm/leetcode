@@ -10,6 +10,7 @@
 | [0282-expression-add-operators](https://github.com/avinashtorm/leetcode/tree/master/0282-expression-add-operators) |
 | [0292-nim-game](https://github.com/avinashtorm/leetcode/tree/master/0292-nim-game) |
 | [0343-integer-break](https://github.com/avinashtorm/leetcode/tree/master/0343-integer-break) |
+| [0441-arranging-coins](https://github.com/avinashtorm/leetcode/tree/master/0441-arranging-coins) |
 | [0670-maximum-swap](https://github.com/avinashtorm/leetcode/tree/master/0670-maximum-swap) |
 | [0779-k-th-symbol-in-grammar](https://github.com/avinashtorm/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1927-sum-game](https://github.com/avinashtorm/leetcode/tree/master/1927-sum-game) |
@@ -255,6 +256,7 @@
 | [0278-first-bad-version](https://github.com/avinashtorm/leetcode/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/avinashtorm/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/avinashtorm/leetcode/tree/master/0410-split-array-largest-sum) |
+| [0441-arranging-coins](https://github.com/avinashtorm/leetcode/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/avinashtorm/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/avinashtorm/leetcode/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/avinashtorm/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
