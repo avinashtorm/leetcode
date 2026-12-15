@@ -84,6 +84,7 @@
 | [0518-coin-change-ii](https://github.com/avinashtorm/leetcode/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/avinashtorm/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/avinashtorm/leetcode/tree/master/0542-01-matrix) |
+| [0643-maximum-average-subarray-i](https://github.com/avinashtorm/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/avinashtorm/leetcode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/avinashtorm/leetcode/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/avinashtorm/leetcode/tree/master/0735-asteroid-collision) |
@@ -505,6 +506,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/avinashtorm/leetcode/tree/master/0239-sliding-window-maximum) |
+| [0643-maximum-average-subarray-i](https://github.com/avinashtorm/leetcode/tree/master/0643-maximum-average-subarray-i) |
 ## Monotonic Queue
 |  |
 | ------- |
