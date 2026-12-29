@@ -27,6 +27,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/avinashtorm/leetcode/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/avinashtorm/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/avinashtorm/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0190-reverse-bits](https://github.com/avinashtorm/leetcode/tree/master/0190-reverse-bits) |
@@ -57,6 +58,7 @@
 | [0042-trapping-rain-water](https://github.com/avinashtorm/leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/avinashtorm/leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/avinashtorm/leetcode/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/avinashtorm/leetcode/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/avinashtorm/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/avinashtorm/leetcode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/avinashtorm/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -179,6 +181,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/avinashtorm/leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/avinashtorm/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/avinashtorm/leetcode/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/avinashtorm/leetcode/tree/master/0085-maximal-rectangle) |
 | [0131-palindrome-partitioning](https://github.com/avinashtorm/leetcode/tree/master/0131-palindrome-partitioning) |
