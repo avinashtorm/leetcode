@@ -50,6 +50,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/avinashtorm/leetcode/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/avinashtorm/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/avinashtorm/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/avinashtorm/leetcode/tree/master/0035-search-insert-position) |
@@ -230,6 +231,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/avinashtorm/leetcode/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/avinashtorm/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/avinashtorm/leetcode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/avinashtorm/leetcode/tree/master/0141-linked-list-cycle) |
@@ -246,6 +248,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/avinashtorm/leetcode/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/avinashtorm/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/avinashtorm/leetcode/tree/master/0169-majority-element) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/avinashtorm/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
