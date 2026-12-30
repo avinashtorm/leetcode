@@ -50,6 +50,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/avinashtorm/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/avinashtorm/leetcode/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/avinashtorm/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/avinashtorm/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -231,6 +232,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/avinashtorm/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/avinashtorm/leetcode/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/avinashtorm/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/avinashtorm/leetcode/tree/master/0075-sort-colors) |
@@ -311,6 +313,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/avinashtorm/leetcode/tree/master/0011-container-with-most-water) |
 | [0402-remove-k-digits](https://github.com/avinashtorm/leetcode/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/avinashtorm/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0670-maximum-swap](https://github.com/avinashtorm/leetcode/tree/master/0670-maximum-swap) |
